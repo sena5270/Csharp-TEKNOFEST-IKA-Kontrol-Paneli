@@ -1,0 +1,25 @@
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\ELEKTRİKARGE_İKA_.exe.config
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\ELEKTRİKARGE_İKA_.exe
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\ELEKTRİKARGE_İKA_.pdb
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.csproj.AssemblyReference.cache
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.Form1.resources
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.Properties.Resources.resources
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.csproj.GenerateResource.cache
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.csproj.CoreCompileInputs.cache
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTR_K.444FA376.Up2Date
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.exe
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.pdb
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\GMap.NET.Core.dll
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\GMap.NET.WindowsForms.dll
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\System.IO.Ports.dll
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\System.IO.Ports.xml
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.Form2.resources
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\AForge.dll
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\AForge.Video.dll
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\AForge.xml
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\AForge.Video.xml
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\tank gif3.gif
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\obj\Debug\ELEKTRİKARGE_İKA_.exe.config
+C:\Users\Sena Nur Doğan\source\repos\ELEKTRİKARGE_İKA_\ELEKTRİKARGE_İKA_\bin\Debug\ALC_LINK.dll
